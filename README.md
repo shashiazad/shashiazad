@@ -69,11 +69,11 @@ No description provided.
 
 ---
 
-### 🥉 [MonitorMixer](https://github.com/shashiazad/MonitorMixer)
+### 🥉 [infra-pilot](https://github.com/shashiazad/infra-pilot)
 
-No description provided.
+An Agentic AI Based Infrastructure Investigator
 
-![Stars](https://img.shields.io/github/stars/shashiazad/MonitorMixer?style=flat-square&label=%E2%AD%90&color=f0c674) ![Last Commit](https://img.shields.io/github/last-commit/shashiazad/MonitorMixer?style=flat-square&label=updated) ![Language](https://img.shields.io/badge/-Swift-4c9be8?style=flat-square)
+![Stars](https://img.shields.io/github/stars/shashiazad/infra-pilot?style=flat-square&label=%E2%AD%90&color=f0c674) ![Last Commit](https://img.shields.io/github/last-commit/shashiazad/infra-pilot?style=flat-square&label=updated) ![Language](https://img.shields.io/badge/-Python-4c9be8?style=flat-square)
 
 <!-- FEATURED-PROJECTS:END -->
 
